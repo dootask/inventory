@@ -2,8 +2,8 @@ name:
   en: Inventory & Warehouse
   zh: 进销存与仓库管理
 description:
-  en: Lightweight WMS/ERP inventory plugin for DooTask with multi-warehouse stock ledger, moving weighted average costing, anti-oversell transaction locks, purchase/sales/transfer/stocktake orders, supplier CRM, low-stock alerts, A4 QR/barcode sticker batch printing, and 3-sheet Excel export.
-  zh: 轻量级企业进销存与多仓库管理中心，支持 SKU 唯一锁、移动加权平均成本自动核算、防超卖事务锁（杜绝负库存）、采购入库/销售出库/跨仓调拨/库存盘点全链路单据、不可篡改库存流水账、往来单位档案、低库存群预警与任务派发、A4 条码/二维码贴纸批量打印与三表 Excel 导出。
+  en: Multi-warehouse inventory hub with stock orders, oversell protection, low-stock alerts, and QR label printing.
+  zh: 企业进销存与多仓库管理，支持出入库单据、防超卖校验、预警与条码打印。
 author: kuaifan
 website: https://www.dootask.com/
 github: https://github.com/dootask/inventory

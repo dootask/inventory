@@ -335,7 +335,7 @@ export function InventoryWorkbench() {
       <header className="inv-app-header">
         <div className="flex min-w-0 flex-1 items-center gap-3">
           <div className="flex min-w-0 items-center gap-2">
-            <span className="inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-[#84c56a] text-white">
+            <span className="inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-lg text-white shadow-xs" style={{ backgroundColor: '#D98A3C' }}>
               <Boxes className="h-4 w-4" />
             </span>
             <h1 className="truncate text-[15px] font-semibold tracking-tight text-foreground">

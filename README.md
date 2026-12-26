@@ -1,15 +1,38 @@
-# Inventory & Warehouse (`inventory`)
+# Inventory & Warehouse
 
-Lightweight enterprise WMS/ERP inventory management plugin for DooTask v2 — built with a 100% MoonBit 1.0 Native single binary + SQLite WAL backend and a React 19 + Tailwind v4 + Radix UI SPA frontend.
+Replace error-prone inventory spreadsheets with real-time multi-warehouse stock control, orders, moving-average costing, and low-stock alerts.
 
-## Key Capabilities
+<!-- github-only-start -->
+![Inventory & Warehouse Preview](docs/preview.png)
+<!-- github-only-end -->
 
-- **SKU Catalog, Multi-Warehouse & Barcode/QR**: Global SKU uniqueness lock (`HTTP 409 SKU_DUPLICATE`), per-warehouse real-time stock breakdown & total valuation, moving weighted average costing, scannable QR code + Code 128 linear barcode generation, A4 batch shelf/product sticker printing, and `.xlsx` template download & batch SKU import (with formula-injection and XSS protection).
-- **4 Standard Stock Order Types with Anti-Oversell Locks (`SQLite BEGIN IMMEDIATE`)**:
-  1. **Purchase Inbound**: Links to suppliers and automatically recalculates moving weighted average cost (`(beforeQty * avgCost + inQty * unitPrice) / (beforeQty + inQty)`).
-  2. **Sales / Issue Outbound**: Links to customers or internal recipients, records sale price and calculates gross profit & margin; strictly blocks negative stock with `HTTP 409 INSUFFICIENT_STOCK`.
-  3. **Cross-Warehouse Transfer**: Atomic source-deduction and target-addition transaction writing paired `transfer_out` / `transfer_in` ledger records.
-  4. **Inventory Stocktake**: Records actual counted quantities, computes surplus/deficit quantities and values, and automatically posts `stocktake_gain` / `stocktake_loss` adjustments.
-- **Immutable Stock Movement Ledger**: Full audit trail (before qty, delta, after qty, order no, operator, timestamp) filterable by SKU, warehouse, and movement type.
-- **Suppliers, Customers & Low-Stock Alerts**: Counterparty management with trade totals, real-time shortage detection with live DooTask menu badge (`badge_clear_on_open: false`), one-click low-stock alert cards to DooTask procurement groups, and one-click `addTask` replenishment task creation.
-- **Gross Profit & Turnover Dashboard + 3-Sheet Excel Export**: Total stock value, 7/30-day inbound/outbound trend, gross profit summary, shortage & slow-moving rankings, and lazy-loaded 3-sheet `.xlsx` export (Real-Time Multi-Warehouse Ledger + Stock Movement Ledger + Gross Profit Summary) via 60s one-time short links.
+## Key Features
+
+- **Multi-Warehouse Ledger & Oversell Guard**: Track real-time stock by warehouse and prevent negative inventory on outbound orders.
+- **Complete Order Workflows**: Handle purchase receipts, sales shipments, transfers, and stocktakes with automatic ledger updates.
+- **Moving Average Costing**: Automatically update unit costs on stock-in and monitor total inventory valuation.
+- **Low-Stock Alerts & Label Printing**: Send chat alerts below safety thresholds and batch-print A4 barcode/QR stickers.
+- **Suppliers, Customers & Excel Reports**: Manage partner profiles and export stock summaries, movements, and orders.
+
+## Ideal For
+
+- E-Commerce & Trade: stock control, multi-warehouse transfers, and inventory valuation
+- Admin & IT Stockrooms: office supplies, swag, and spare hardware tracking
+- Operations & Field Teams: raw materials intake, project drawdowns, and periodic stocktakes
+
+## Quick Start
+
+1. Set up warehouses, SKUs, and safety stock thresholds in Warehouses and Catalog.
+2. Create and confirm Purchase, Sales, Transfer, or Stocktake orders in Orders.
+3. Monitor low-stock alerts, print QR labels, and export Excel reports anytime.
+
+<!-- github-only-start -->
+---
+
+## About DooTask
+
+This plugin is built for **[DooTask](https://github.com/kuaifan/dootask)**, an open-source project collaboration and team messaging platform. Install it with one click from the DooTask App Store.
+
+- Main Repository: [https://github.com/kuaifan/dootask](https://github.com/kuaifan/dootask)
+- Website: [https://www.dootask.com](https://www.dootask.com)
+<!-- github-only-end -->
