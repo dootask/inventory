@@ -2,8 +2,8 @@ name:
   en: Inventory & Warehouse
   zh: 进销存与仓库管理
 description:
-  en: Multi-warehouse inventory hub with stock orders, oversell protection, low-stock alerts, and QR label printing.
-  zh: 企业进销存与多仓库管理，支持出入库单据、防超卖校验、预警与条码打印。
+  en: "Keep multi-warehouse stock accurate: block overselling, catch low stock early, and print shelf barcodes."
+  zh: 多仓出入库一本清账：严防负库存超卖，低于安全线自动预警，打条码盘点对账。
 author: kuaifan
 website: https://www.dootask.com/
 github: https://github.com/dootask/inventory
