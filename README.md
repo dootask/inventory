@@ -3,7 +3,10 @@
 Replace error-prone inventory spreadsheets with real-time multi-warehouse stock control, orders, moving-average costing, and low-stock alerts.
 
 <!-- github-only-start -->
-![Inventory & Warehouse Preview](docs/preview.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/preview_dark.png">
+  <img alt="Inventory & Warehouse Preview" src="docs/preview.png">
+</picture>
 <!-- github-only-end -->
 
 ## Key Features

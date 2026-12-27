@@ -3,7 +3,10 @@
 帮助中小企业告别混乱的库存表格，实现多仓库实时库存管理、采购入库、销售出库、调拨盘点、成本核算与低库存自动预警。
 
 <!-- github-only-start -->
-![进销存与仓库管理界面预览](docs/preview.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/preview_dark.png">
+  <img alt="进销存与仓库管理界面预览" src="docs/preview.png">
+</picture>
 <!-- github-only-end -->
 
 ## 核心功能
