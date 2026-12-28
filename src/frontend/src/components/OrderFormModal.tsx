@@ -425,7 +425,7 @@ export function OrderFormModal({
               <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
                 <div>
                   <label className="mb-1 block text-xs font-medium text-[var(--text-2)]">
-                    {t('recipient')}（内部领用可选 DooTask 成员）
+                    {t('recipient')}（内部领用可选工作区成员）
                   </label>
                   <div className="flex items-center gap-2">
                     <input

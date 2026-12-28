@@ -172,7 +172,7 @@ export function PartnersView({
   async function handlePickAlertGroup() {
     const group = await pickDooTaskGroup(Number(dialogIdInput) || undefined)
     if (!group) {
-      await showToast('info', '独立模式可直接输入 DooTask 群聊 ID')
+      await showToast('info', '独立模式可直接输入群聊 ID')
       return
     }
     setDialogIdInput(String(group.dialogId))
